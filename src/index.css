@@ -1,0 +1,70 @@
+@import '@fontsource-variable/archivo/wdth.css';
+@import '@fontsource-variable/instrument-sans';
+@import '@fontsource/caveat/500.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  @apply bg-paper text-ink font-body antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #f7941d;
+  color: #ffffff;
+}
+
+/* Bold grotesque headings */
+.heading {
+  font-family: 'Archivo Variable', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.04;
+}
+
+/* Handwritten section label, e.g. "/ Contact Information" */
+.hand-label {
+  @apply font-hand text-xl text-ink/80 md:text-2xl;
+}
+.hand-label::before {
+  content: '/ ';
+}
+
+/* Big rounded section card */
+.panel {
+  @apply mx-auto max-w-6xl rounded-[2.5rem] bg-card px-6 py-16 shadow-card md:px-14 md:py-20;
+}
+
+input,
+textarea {
+  @apply w-full border-0 border-b border-line bg-transparent py-2.5 text-sm text-ink placeholder:text-muted/70 focus:border-accent focus:outline-none focus:ring-0;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 2px solid #f7941d;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none !important;
+  }
+}
