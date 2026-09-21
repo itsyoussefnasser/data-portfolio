@@ -13,23 +13,29 @@ export default function Portfolio() {
           heading={portfolio.heading}
           sub={portfolio.sub}
           right={
-            <Reveal delay={0.2}>
-              <a
-                href={site.github}
-                className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
-              >
-                Complete Portfolio
-                <span aria-hidden="true">»</span>
-              </a>
-            </Reveal>
+            site.github ? (
+              <Reveal delay={0.2}>
+                <a
+                  href={site.github}
+                  className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:border-accent hover:text-accent"
+                >
+                  Complete Portfolio
+                  <span aria-hidden="true">»</span>
+                </a>
+              </Reveal>
+            ) : null
           }
         />
         <div className="grid gap-5 md:grid-cols-2">
-          {portfolio.items.map((p, i) => (
+          {portfolio.items.map((p, i) => {
+            // Cards only become links once there is somewhere real to send people.
+            const Card = p.url ? 'a' : 'div'
+            const linkProps = p.url ? { href: p.url, target: '_blank', rel: 'noreferrer' } : {}
+            return (
             <Reveal key={p.title} delay={Math.min(i * 0.07, 0.25)}>
               <Tilt3D max={5}>
-                <a
-                  href={p.url}
+                <Card
+                  {...linkProps}
                   className="group block rounded-3xl border border-line bg-white p-5 transition-shadow duration-300 hover:shadow-card"
                 >
                   <div className="flex items-center justify-center rounded-2xl bg-paper/70 py-8">
@@ -48,10 +54,11 @@ export default function Portfolio() {
                       </span>
                     ))}
                   </div>
-                </a>
+                </Card>
               </Tilt3D>
             </Reveal>
-          ))}
+            )
+          })}
         </div>
       </div>
     </section>

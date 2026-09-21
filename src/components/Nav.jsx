@@ -2,7 +2,6 @@ const links = [
   { href: '#skills', label: 'Skills' },
   { href: '#about', label: 'About' },
   { href: '#portfolio', label: 'Portfolio' },
-  { href: '#reviews', label: 'Reviews' },
 ]
 
 export default function Nav() {

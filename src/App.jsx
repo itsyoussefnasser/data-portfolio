@@ -7,7 +7,6 @@ import Hero from './sections/Hero.jsx'
 import Skills from './sections/Skills.jsx'
 import About from './sections/About.jsx'
 import Portfolio from './sections/Portfolio.jsx'
-import Reviews from './sections/Reviews.jsx'
 import Contact from './sections/Contact.jsx'
 import Footer from './sections/Footer.jsx'
 
@@ -99,7 +98,6 @@ export default function App() {
         <Skills />
         <About />
         <Portfolio />
-        <Reviews />
         <Contact />
       </main>
       <Footer />
