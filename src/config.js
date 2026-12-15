@@ -9,10 +9,10 @@
 export const site = {
   firstName: 'Youssef',
   lastName: 'Shawky',
-  role: 'Data Analyst',
-  eyebrow: 'Data Analyst — Class of 2026',
+  role: 'AI Solutions Engineer | Data Analyst',
+  eyebrow: 'AI Solutions Engineer · Data Analyst',
   tagline:
-    'Data analyst in Ankara, Türkiye. I take data from where it actually lives — ERP exports, operational systems, messy spreadsheets — and turn it into the reporting a business uses to decide something.',
+    'Software engineer in Ankara, Türkiye, building AI and data solutions for businesses: live dashboards, AI chatbots over company data, and web platforms that replace manual work.',
   location: 'Ankara, Türkiye',
   timezone: 'GMT+3',
   email: 'y.nasser2022@gmail.com',
