@@ -6,7 +6,7 @@ import { portfolio, site } from '../config.js'
 
 export default function Portfolio() {
   return (
-    <section id="portfolio" className="px-4 py-10">
+    <section id="data-analysis" className="px-4 py-10">
       <div className="panel">
         <SectionHead
           label={portfolio.label}
@@ -44,10 +44,10 @@ export default function Portfolio() {
                   <div className="flex items-start justify-between gap-4 px-1.5 pb-1 pt-5">
                     <div>
                       <h3 className="heading text-xl transition-colors group-hover:text-accent">{p.title}</h3>
-                      <p className="mt-1.5 text-[13px] leading-relaxed text-muted">{p.summary}</p>
+                      <p className="mt-2 text-sm leading-relaxed text-ink/70">{p.summary}</p>
                     </div>
                   </div>
-                  <div className="flex flex-wrap gap-1.5 px-1.5 pb-1">
+                  <div className="mt-3 flex flex-wrap gap-1.5 px-1.5 pb-1">
                     {p.tools.map((t) => (
                       <span key={t} className="rounded-full bg-paper px-2.5 py-1 text-[11px] font-medium text-ink/60">
                         {t}

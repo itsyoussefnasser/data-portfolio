@@ -41,7 +41,7 @@ export default function Hero() {
           <div className="hero-item mx-auto mb-7 h-24 w-24 overflow-hidden rounded-full shadow-card ring-4 ring-white md:h-28 md:w-28">
             <img src={avatar} alt={`${site.firstName} ${site.lastName}`} className="h-full w-full object-cover" />
           </div>
-          <p className="hero-item mb-4 inline-block rounded-full border border-line bg-white px-4 py-1.5 text-xs font-medium text-ink/70">
+          <p className="hero-item mb-4 inline-block whitespace-nowrap rounded-full border border-line bg-white px-3 py-1.5 text-[11px] sm:px-4 sm:text-xs font-medium text-ink/70">
             {site.eyebrow}
           </p>
           <h1 className="hero-item heading text-6xl md:text-[7.5rem]">
@@ -49,10 +49,10 @@ export default function Hero() {
             <br />
             {site.lastName}
           </h1>
-          <p className="hero-item mx-auto mt-6 max-w-xl text-sm text-muted md:text-base">{site.tagline}</p>
+          <p className="hero-item mx-auto mt-6 max-w-md text-sm text-ink/70 md:text-base">{site.tagline}</p>
           <div className="hero-item mt-9 flex items-center justify-center gap-3">
             <a
-              href="#portfolio"
+              href="#full-stack"
               className="rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-black"
             >
               View my work

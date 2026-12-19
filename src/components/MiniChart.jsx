@@ -29,6 +29,25 @@ const charts = {
       <path d="M14 100 C 50 92, 66 60, 98 66 S 152 38, 186 30" fill="none" stroke="#F7941D" strokeWidth="3.5" strokeLinecap="round" />
     </g>
   ),
+  // pass network: players joined by passes, the key player in orange
+  network: (
+    <g>
+      <path d="M22 62 L62 26 L104 58 L62 98 Z M104 58 L22 62 M62 26 L146 22 L104 58 L146 98 L62 98 M146 22 L182 60 L146 98 M104 58 L182 60" fill="none" stroke="#D9D9D9" strokeWidth="3" strokeLinejoin="round" />
+      {[[22, 62], [62, 26], [62, 98], [146, 22], [146, 98], [182, 60]].map(([x, y]) => (
+        <circle key={`${x}-${y}`} cx={x} cy={y} r="8" fill="#3E3E3E" />
+      ))}
+      <circle cx="104" cy="58" r="14" fill="#F7941D" />
+    </g>
+  ),
+  // running total with the newest rows in orange
+  live: (
+    <g>
+      {[22, 30, 36, 46, 52, 62, 74, 88].map((h, i) => (
+        <rect key={i} x={12 + i * 22} y={110 - h} width="14" height={h} rx="3" fill={i > 5 ? '#F7941D' : '#D9D9D9'} />
+      ))}
+      <path d="M19 76 L63 62 L107 46 L151 24" fill="none" stroke="#3E3E3E" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+    </g>
+  ),
 }
 
 export default function MiniChart({ kind = 'bars', className = '' }) {

@@ -1,7 +1,8 @@
 const links = [
-  { href: '#skills', label: 'Skills' },
   { href: '#about', label: 'About' },
-  { href: '#portfolio', label: 'Portfolio' },
+  { href: '#full-stack', label: 'Full-Stack', phone: true },
+  { href: '#data-analysis', label: 'Data Analysis', phone: true },
+  { href: '#skills', label: 'Skills' },
 ]
 
 export default function Nav() {
@@ -21,14 +22,16 @@ export default function Nav() {
         <a
           key={l.href}
           href={l.href}
-          className="hidden rounded-full px-3.5 py-2 text-[13px] font-medium text-white/90 transition-colors hover:bg-white/10 sm:block"
+          className={`whitespace-nowrap rounded-full px-2 py-2 text-[13px] font-medium text-white/90 transition-colors hover:bg-white/10 sm:block sm:px-3.5 ${
+            l.phone ? 'block' : 'hidden'
+          }`}
         >
           {l.label}
         </a>
       ))}
       <a
         href="#contact"
-        className="rounded-full bg-accent px-4 py-2 text-[13px] font-semibold text-white transition-colors hover:bg-accentdark"
+        className="whitespace-nowrap rounded-full bg-accent px-3 py-2 sm:px-4 text-[13px] font-semibold text-white transition-colors hover:bg-accentdark"
       >
         Contact me
       </a>

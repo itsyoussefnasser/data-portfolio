@@ -6,6 +6,7 @@ import Nav from './components/Nav.jsx'
 import Hero from './sections/Hero.jsx'
 import Skills from './sections/Skills.jsx'
 import About from './sections/About.jsx'
+import Websites from './sections/Websites.jsx'
 import Portfolio from './sections/Portfolio.jsx'
 import Contact from './sections/Contact.jsx'
 import Footer from './sections/Footer.jsx'
@@ -63,7 +64,7 @@ export default function App() {
         )
       })
 
-      // alternating cards lag slightly behind for depth
+      // alternating cards lag slightly behind for depth (two columns only: stacked cards would overlap)
       const lag = (sel, from, to) =>
         gsap.utils.toArray(sel).forEach((el) => {
           gsap.fromTo(el, { y: from }, {
@@ -72,8 +73,9 @@ export default function App() {
             scrollTrigger: { trigger: el.parentElement, start: 'top bottom', end: 'bottom top', scrub: true },
           })
         })
-      lag('#skills .grid > div:nth-child(even) > div', 44, -24)
-      lag('#portfolio .grid > div:nth-child(even) > div', 60, -30)
+      const twoColumns = window.matchMedia('(min-width: 768px)').matches
+      if (twoColumns) lag('#skills .grid > div:nth-child(even) > div', 44, -24)
+      if (twoColumns) lag('#data-analysis .grid > div:nth-child(even) > div', 60, -30)
 
       // giant footer name slides with the scroll
       gsap.fromTo('.footer-name', { xPercent: 3 }, {
@@ -95,9 +97,10 @@ export default function App() {
       <Nav />
       <main>
         <Hero />
-        <Skills />
         <About />
+        <Websites />
         <Portfolio />
+        <Skills />
         <Contact />
       </main>
       <Footer />
