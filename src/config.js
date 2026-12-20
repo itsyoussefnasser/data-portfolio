@@ -13,7 +13,7 @@ export const site = {
   eyebrow: 'Software Engineer · AI · Data · Full-Stack · Product',
   tagline:
     'I’m a software engineer interested in AI, data, full-stack and product engineering. I build the whole thing: the data underneath, the app on top, and the details people notice when they use it.',
-  location: 'Ankara, Türkiye',
+  location: 'Kuwait',
   timezone: 'GMT+3',
   email: 'y.nasser2022@gmail.com',
   linkedin: 'https://www.linkedin.com/in/youssef-shawky-6058712a4/',
