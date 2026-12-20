@@ -27,64 +27,49 @@ export const skills = {
   sub: 'I build web products from the database to the interface, put AI to work on real business data, and turn messy exports into numbers people can act on.',
   items: [
     {
-      title: 'Full-Stack Engineering',
-      desc: 'Complete web apps built and shipped: interface, API, database, sign-in, payments and admin. One of them runs a therapy clinic’s bookings every day.',
-      tags: ['Next.js', 'TypeScript', 'PostgreSQL'],
+      title: 'Front End',
+      desc: 'Fast, responsive interfaces that work on a phone first, including Arabic versions with proper right-to-left layouts.',
+      tags: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Arabic RTL'],
     },
     {
-      title: 'Product Engineering',
-      desc: 'Starting from what the owner and the customer need, then deciding what to build, shipping it in steps and improving it from feedback.',
-      tags: ['Scoping', 'UX', 'Iteration'],
+      title: 'Back End & Databases',
+      desc: 'APIs, business rules and databases behind the screens, from a clinic’s bookings to a company’s accounts.',
+      tags: ['Node.js', 'Python', 'FastAPI', 'REST APIs', 'PostgreSQL', 'Prisma'],
+    },
+    {
+      title: 'Payments, Accounts & Launch',
+      desc: 'The parts a real product needs: sign-in, user roles, card payments, refunds, owner dashboards and hosting.',
+      tags: ['Stripe', 'Clerk', 'Admin dashboards', 'Vercel', 'Git / GitHub'],
     },
     {
       title: 'AI & Automation',
-      desc: 'Chatbots that answer questions directly from a client’s own data, and automated workflows that remove repeated manual steps.',
-      tags: ['LLM Chatbots', 'Function Calling', 'Automation'],
+      desc: 'Assistants that answer from a company’s own live data, tested against known answers, and workflows that remove manual steps.',
+      tags: ['LLM APIs', 'AI Agents', 'Function Calling', 'Prompt Engineering', 'LLM Evaluation'],
+    },
+    {
+      title: 'Data Analysis & BI',
+      desc: 'From a messy export to a clear report: cleaning, modelling, dashboards and a recommendation at the end.',
+      tags: ['Power BI', 'DAX', 'Power Query', 'Star Schema', 'Excel'],
+    },
+    {
+      title: 'Python & SQL for Data',
+      desc: 'Extracting, cleaning and reshaping data in code, so that a report can be rebuilt any time the data changes.',
+      tags: ['SQL', 'pandas', 'NumPy', 'ETL', 'Streamlit', 'Plotly'],
+    },
+    {
+      title: 'Finance & ERP Data',
+      desc: 'Turning ledgers and journals into cash flow, money owed and budget reports that match the accountant’s figures.',
+      tags: ['Oracle ERP', 'Oracle Database', 'Odoo', 'General Ledger', 'Reconciliation'],
     },
     {
       title: '3D & Motion on the Web',
-      desc: 'Real-time 3D scenes and scroll-driven stories that run in the browser, with a version for phones and for people who turn motion off.',
-      tags: ['Three.js', 'GSAP', 'WebGL'],
+      desc: 'Real-time 3D scenes and scroll-driven stories that run in the browser, on phones too.',
+      tags: ['Three.js', 'React Three Fiber', 'WebGL', 'GSAP'],
     },
     {
-      title: 'Data Cleaning',
-      desc: 'Messy, inconsistent exports turned into analysis-ready tables. On one retail project this meant flagging 15 duplicate orders and 34 records with missing fields before any analysis could be trusted.',
-      tags: ['Excel', 'Power Query', 'Python'],
-    },
-    {
-      title: 'Power BI & DAX',
-      desc: 'Full BI workflow: star-schema modelling, DAX measures, drill-throughs and report pages built for the person reading them.',
-      tags: ['Power BI', 'DAX', 'Star Schema'],
-    },
-    {
-      title: 'Data Modelling',
-      desc: 'Fact and dimension tables designed so the questions people ask later are actually answerable. 1.7M call records modelled into a working star schema.',
-      tags: ['Star Schema', 'Modelling'],
-    },
-    {
-      title: 'ERP & CRM Data',
-      desc: 'Extracting usable data out of Oracle ERP and Odoo — general ledgers, journals, chart of accounts — and mapping it to something a business can report on.',
-      tags: ['Oracle ERP', 'Odoo', 'SQL'],
-    },
-    {
-      title: 'Excel Reporting',
-      desc: 'Advanced formulas, pivot tables and reporting templates that a non-technical team can maintain after I hand them over.',
-      tags: ['Excel', 'Pivot Tables'],
-    },
-    {
-      title: 'SQL',
-      desc: 'Joins, aggregation and filtering to shape data at the source instead of dragging everything into the dashboard.',
-      tags: ['SQL', 'Reporting'],
-    },
-    {
-      title: 'Arabic & English Products',
-      desc: 'Bilingual sites with proper right-to-left layouts, where the Arabic is designed in from the start and not added as a translation afterwards.',
-      tags: ['RTL', 'Localisation'],
-    },
-    {
-      title: 'Analysis That Ends in a Decision',
-      desc: 'Every project finishes with a recommendation, not a chart. What happened, why it matters, and what to do about it.',
-      tags: ['KPIs', 'Reporting'],
+      title: 'Product Engineering',
+      desc: 'Working out what the owner and their customers need, deciding what to build first, and improving it from feedback.',
+      tags: ['Requirements', 'UX', 'Stakeholders', 'Agile'],
     },
   ],
 }

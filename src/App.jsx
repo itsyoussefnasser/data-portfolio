@@ -74,7 +74,7 @@ export default function App() {
           })
         })
       const twoColumns = window.matchMedia('(min-width: 768px)').matches
-      if (twoColumns) lag('#skills .grid > div:nth-child(even) > div', 44, -24)
+      if (window.matchMedia('(min-width: 1024px)').matches) lag('#skills .grid > div:nth-child(3n + 2) > div', 44, -24) // middle column
       if (twoColumns) lag('#data-analysis .grid > div:nth-child(even) > div', 60, -30)
 
       // giant footer name slides with the scroll
